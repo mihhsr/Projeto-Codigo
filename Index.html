@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> nutriflora.com</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #ffffff;
+            color: #0e2a47; /* Azul escuro */
+        }
+
+        header {
+            background-color: #0e2a47; /* Azul escuro */
+            padding: 20px;
+            text-align: center;
+            color: #ffffff;
+        }
+
+        nav {
+            background-color: #0fa64a; /* Verde */
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 10px 15px;
+        }
+
+        nav a:hover {
+            background-color: #0e2a47;
+            border-radius: 5px;
+        }
+
+        .conteudo {
+            padding: 30px;
+        }
+
+        section {
+            display: none;
+        }
+
+        section.ativo {
+            display: block;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #0e2a47;
+            color: white;
+            margin-top: 40px;
+        }
+    </style>
+
+    <script>
+        function mostrarAba(abaId) {
+            const abas = document.querySelectorAll("section");
+            abas.forEach(aba => aba.classList.remove("ativo"));
+            document.getElementById(abaId).classList.add("ativo");
+        }
+    </script>
+</head>
+
+<body>
+
+    <header>
+        <h1>NutriFlora</h1>
+        <p>Te ajudando na sua dieta com simplicidade!</p>
+    </header>
+
+    <nav>
+        <a href="#" onclick="mostrarAba('home')">Feed</a>
+        <a href="#" onclick="mostrarAba('sobre')"> Tabela </a>
+        <a href="#" onclick="mostrarAba('servicos')">Planos</a>
+        <a href="#" onclick="mostrarAba('contato')">Contato </a>
+    </nav>
+
+    <div class="conteudo">
+        <section id="home" class="ativo">
+            <h2>Página Inicial</h2>
+            <p>Bem-vindo! Aqui é a área principal do seu site.</p>
+        </section>
+
+        <section id="sobre">
+            <h2>Sobre</h2>
+            <p>Coloque aqui informações sobre você ou seu projeto.</p>
+        </section>
+
+        <section id="servicos">
+            <h2>Serviços</h2>
+            <p>Liste os serviços que você oferece ou informações importantes.</p>
+        </section>
+
+        <section id="contato">
+            <h2>Contato</h2>
+            <p>Adicione seu email, telefone, redes sociais, etc.</p>
+        </section>
+    </div>
+
+    <footer>
+        © 2025 - NutriFlora| Nutrição básica.
+    </footer>
+
+</body>
+</html>
